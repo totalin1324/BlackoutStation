@@ -7,8 +7,7 @@ Final project for **3D Game Basics** — single-person project by Choi Junghyun 
 
 ## Download & Play
 
-- **Windows build:** see the [Releases](../../releases) page → download `BlackoutStation_Windows.zip`, unzip, run `BlackoutStation.exe`.
-- **Gameplay video (with subtitles):** also attached to the same release.
+- **Windows build:** [`Build/BlackoutStation_Windows.zip`](Build/BlackoutStation_Windows.zip) → download, unzip, run `BlackoutStation.exe`.
 
 ## Goal
 
